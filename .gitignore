@@ -1,0 +1,6 @@
+.env
+.env.*
+*.backup-*
+benchmark-results*.csv
+.codex/
+.codex-local/

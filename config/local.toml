@@ -1,0 +1,12 @@
+model = "fahim-coder:latest"
+model_context_window = 6144
+sandbox_mode = "read-only"
+approval_policy = "on-request"
+[features]
+plugins = false
+hooks = false
+apps = false
+computer_use = false
+browser_use = false
+memories = false
+image_generation = false
